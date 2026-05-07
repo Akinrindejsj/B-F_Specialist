@@ -1,0 +1,1035 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Best Friends B-F Specialist Hospital | Surulere, Lagos</title>
+<meta name="description" content="Best Friends B-F Specialist Hospital — Premier gynecological, obstetric and family care in Surulere, Lagos. Open 24 hours."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0f2744;
+  --teal:#00a896;
+  --teal-dark:#007a6e;
+  --teal-light:#e6f7f5;
+  --green:#06d6a0;
+  --gold:#ffd166;
+  --red:#ef476f;
+  --white:#ffffff;
+  --off-white:#f8fffe;
+  --text:#0d1b2a;
+  --muted:#5a6a7a;
+  --border:#dde8e6;
+  --radius:14px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);line-height:1.6;overflow-x:hidden}
+
+/* ══ MEDICAL PARTICLE BG ══ */
+#medical-particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.4}
+
+/* ══ TOPBAR ══ */
+.topbar{background:var(--navy);color:rgba(255,255,255,.85);font-size:.78rem;display:flex;justify-content:space-between;align-items:center;padding:.55rem 5%;gap:.75rem;flex-wrap:wrap;position:relative;z-index:200}
+.topbar a{color:inherit;text-decoration:none}
+.topbar-item{display:flex;align-items:center;gap:.4rem}
+.topbar-item svg{width:13px;height:13px;fill:var(--teal);flex-shrink:0}
+.topbar-pulse{width:8px;height:8px;background:#4ade80;border-radius:50%;animation:topPulse 2s infinite;flex-shrink:0}
+@keyframes topPulse{0%,100%{box-shadow:0 0 0 0 rgba(74,222,128,.5)}50%{box-shadow:0 0 0 5px rgba(74,222,128,0)}}
+
+/* ══ NAVBAR ══ */
+nav{position:sticky;top:0;z-index:150;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(15,39,68,.1);display:flex;justify-content:space-between;align-items:center;padding:.75rem 5%}
+.logo{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.logo img{height:52px;width:auto;object-fit:contain}
+.logo-text strong{display:block;font-size:.95rem;color:var(--navy);font-weight:800;line-height:1.2}
+.logo-text span{font-size:.68rem;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.nav-links{list-style:none;display:flex;gap:1.8rem;align-items:center}
+.nav-links a{text-decoration:none;font-size:.88rem;font-weight:600;color:var(--text);transition:color .2s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--teal);transition:width .3s;border-radius:2px}
+.nav-links a:hover::after{width:100%}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{background:var(--teal)!important;color:#fff!important;padding:.55rem 1.4rem;border-radius:50px;transition:background .2s!important}
+.nav-cta:hover{background:var(--teal-dark)!important}
+.nav-cta::after{display:none!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--text);border-radius:4px;transition:.3s}
+
+/* ══ ECG LINE ══ */
+.ecg-container{position:absolute;bottom:0;left:0;width:100%;overflow:hidden;height:70px;z-index:5}
+.ecg-svg{position:absolute;bottom:0;left:-100%;animation:ecgScroll 4s linear infinite}
+@keyframes ecgScroll{0%{left:-100%}100%{left:100%}}
+
+/* ══ HERO ══ */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('Images/front-building.jfif') center/cover no-repeat}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(15,39,68,.92) 0%,rgba(0,168,150,.7) 70%,rgba(15,39,68,.8) 100%)}
+.hero-grid-pattern{position:absolute;inset:0;background-image:linear-gradient(rgba(0,168,150,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(0,168,150,.08) 1px,transparent 1px);background-size:40px 40px;z-index:1}
+.hero-floats{position:absolute;inset:0;z-index:2;pointer-events:none}
+.float-icon{position:absolute;opacity:.12;animation:floatDrift linear infinite}
+.float-icon svg{fill:rgba(255,255,255,.8)}
+@keyframes floatDrift{0%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-30px) rotate(180deg)}100%{transform:translateY(0) rotate(360deg)}}
+.hero-content{position:relative;z-index:10;max-width:1200px;margin:0 auto;padding:6rem 5%;display:grid;grid-template-columns:1fr 420px;gap:4rem;align-items:center;width:100%}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);border-radius:50px;padding:.4rem 1rem .4rem .65rem;font-size:.75rem;font-weight:700;color:#fff;letter-spacing:.08em;text-transform:uppercase;margin-bottom:1.5rem}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.4rem,4.5vw,3.8rem);color:#fff;line-height:1.1;margin-bottom:1.25rem}
+.hero h1 em{font-style:italic;color:#7ef0e2}
+.hero-sub{font-size:1rem;color:rgba(255,255,255,.8);max-width:500px;margin-bottom:2.5rem;line-height:1.8}
+.hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{background:var(--teal);color:#fff;padding:.85rem 2rem;border-radius:50px;font-weight:700;font-size:.92rem;text-decoration:none;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 22px rgba(0,168,150,.4);display:inline-flex;align-items:center;gap:.5rem}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,168,150,.55)}
+.btn-outline{border:2px solid rgba(255,255,255,.55);color:#fff;padding:.85rem 2rem;border-radius:50px;font-weight:600;font-size:.92rem;text-decoration:none;transition:background .2s,border-color .2s;display:inline-flex;align-items:center;gap:.5rem}
+.btn-outline:hover{background:rgba(255,255,255,.12);border-color:#fff}
+
+/* hero stats card */
+.hero-card{background:rgba(255,255,255,.1);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:2rem;color:#fff}
+.hero-card-title{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.6);margin-bottom:1.5rem;display:flex;align-items:center;gap:.5rem}
+.hero-card-title::before,.hero-card-title::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.15)}
+.hero-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hstat{background:rgba(255,255,255,.07);border-radius:12px;padding:1rem;text-align:center;border:1px solid rgba(255,255,255,.1);transition:background .2s}
+.hstat:hover{background:rgba(255,255,255,.14)}
+.hstat-num{font-size:2.2rem;font-weight:800;line-height:1;display:block}
+.hstat-lbl{font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;color:rgba(255,255,255,.6);margin-top:.3rem;display:block}
+.hstat-teal{color:#7ef0e2}
+.hstat-gold{color:var(--gold)}
+.open-now{margin-top:1.2rem;background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.3);border-radius:10px;padding:.75rem 1rem;display:flex;align-items:center;gap:.65rem;font-size:.88rem;font-weight:600}
+.pulse-dot{width:10px;height:10px;background:#4ade80;border-radius:50%;animation:topPulse 2s infinite;flex-shrink:0}
+.medical-cross-anim{margin-top:1.2rem;display:flex;justify-content:center;gap:1rem}
+.mcross{width:32px;height:32px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.1);border-radius:8px;animation:crossPulse 2.5s ease-in-out infinite}
+.mcross:nth-child(2){animation-delay:.4s}
+.mcross:nth-child(3){animation-delay:.8s}
+.mcross svg{width:18px;height:18px;fill:rgba(255,255,255,.5)}
+@keyframes crossPulse{0%,100%{transform:scale(1);opacity:.4}50%{transform:scale(1.2);opacity:1}}
+
+/* ══ TRUST STRIP ══ */
+.trust-strip{background:var(--navy);padding:1.5rem 5%;position:relative;z-index:10}
+.trust-inner{max-width:1200px;margin:0 auto;display:flex;gap:1.5rem;justify-content:space-around;flex-wrap:wrap;align-items:center}
+.trust-item{display:flex;align-items:center;gap:.65rem;font-size:.82rem;font-weight:600;color:rgba(255,255,255,.85)}
+.trust-icon{width:38px;height:38px;background:rgba(0,168,150,.2);border:1px solid rgba(0,168,150,.3);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.trust-icon svg{width:18px;height:18px;fill:var(--teal)}
+
+/* ══ SECTIONS ══ */
+section{padding:5.5rem 5%;position:relative;z-index:10}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-tag{display:inline-flex;align-items:center;gap:.5rem;background:var(--teal-light);color:var(--teal-dark);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:.35rem 1rem;border-radius:50px;margin-bottom:1rem}
+.section-tag svg{width:14px;height:14px;fill:var(--teal-dark)}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3vw,2.7rem);line-height:1.2;margin-bottom:1rem;color:var(--navy)}
+.section-sub{color:var(--muted);font-size:.97rem;max-width:600px;margin-bottom:3rem;line-height:1.8}
+
+/* ══ ABOUT ══ */
+.about-bg{background:var(--off-white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
+.about-img-wrap{position:relative;border-radius:22px;overflow:visible}
+.about-img{width:100%;border-radius:22px;object-fit:cover;aspect-ratio:4/3;display:block;box-shadow:0 20px 60px rgba(15,39,68,.2)}
+.about-badge{position:absolute;bottom:-1.5rem;right:-1.5rem;background:var(--teal);color:#fff;border-radius:16px;padding:1.2rem 1.6rem;box-shadow:0 8px 28px rgba(0,168,150,.4);text-align:center;z-index:5}
+.about-badge strong{display:block;font-size:2rem;font-weight:800;line-height:1}
+.about-badge span{font-size:.7rem;opacity:.85;display:block;margin-top:.3rem;text-transform:uppercase;letter-spacing:.05em}
+.about-deco{position:absolute;top:-1.5rem;left:-1.5rem;width:80px;height:80px;border:3px solid var(--teal);border-radius:16px;opacity:.3;z-index:-1}
+.about-list{list-style:none;margin:1.5rem 0 2.5rem}
+.about-list li{display:flex;align-items:flex-start;gap:.75rem;padding:.65rem 0;border-bottom:1px solid var(--border);font-size:.92rem;color:var(--text)}
+.chk{width:24px;height:24px;background:var(--teal-light);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.chk svg{width:13px;height:13px;stroke:var(--teal-dark);fill:none;stroke-width:2.5}
+
+/* ══ STATS COUNTER ══ */
+.stats-section{background:linear-gradient(135deg,var(--navy) 0%,#1a3a5f 100%);padding:4rem 5%}
+.stats-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.stat-card{text-align:center;padding:2rem 1rem;border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);background:rgba(255,255,255,.04);transition:transform .3s,background .3s}
+.stat-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.08)}
+.stat-icon{width:56px;height:56px;background:rgba(0,168,150,.2);border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem}
+.stat-icon svg{width:28px;height:28px;fill:var(--teal)}
+.stat-num{font-size:2.8rem;font-weight:800;color:#fff;line-height:1;display:block}
+.stat-suffix{color:var(--teal);font-size:1.8rem}
+.stat-lbl{font-size:.8rem;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.07em;margin-top:.5rem;display:block}
+
+/* ══ SERVICES ══ */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.5rem}
+.service-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);padding:2rem;transition:transform .3s,box-shadow .3s,border-color .3s;position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:0;background:var(--teal);transition:height .3s;border-radius:0 0 4px 4px}
+.service-card:hover::before{height:100%}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,168,150,.12);border-color:var(--teal)}
+.svc-icon-wrap{width:58px;height:58px;background:linear-gradient(135deg,var(--teal-light),#c8f0ec);border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;transition:transform .3s}
+.service-card:hover .svc-icon-wrap{transform:scale(1.1) rotate(-5deg)}
+.svc-icon-wrap svg{width:28px;height:28px;fill:var(--teal-dark)}
+.service-card h3{font-size:1rem;font-weight:700;margin-bottom:.5rem;color:var(--navy)}
+.service-card p{font-size:.85rem;color:var(--muted);line-height:1.7}
+
+/* ══ DOCTOR ══ */
+.doctor-section{background:linear-gradient(135deg,#0a1f38 0%,#0f2744 60%,#0d3a32 100%);position:relative;overflow:hidden}
+.doctor-dna{position:absolute;right:-60px;top:50%;transform:translateY(-50%);opacity:.04}
+.doctor-grid{display:grid;grid-template-columns:340px 1fr;gap:5rem;align-items:center}
+.doctor-photo-wrap{position:relative}
+.doctor-photo{width:100%;border-radius:22px;background:linear-gradient(135deg,rgba(0,168,150,.15),rgba(255,255,255,.05));border:2px solid rgba(0,168,150,.25);aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem}
+.doctor-photo svg{width:90px;height:90px;fill:rgba(255,255,255,.2)}
+.doctor-photo span{color:rgba(255,255,255,.4);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.doctor-badge{position:absolute;top:-1rem;left:-1rem;background:var(--teal);color:#fff;border-radius:12px;padding:.6rem 1rem;font-size:.75rem;font-weight:700;box-shadow:0 6px 20px rgba(0,168,150,.4)}
+.doc-name{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:#fff;margin-bottom:.4rem}
+.doc-title{font-size:1rem;color:rgba(255,255,255,.6);margin-bottom:1.5rem}
+.doc-quote{font-size:.95rem;color:rgba(255,255,255,.8);line-height:1.85;max-width:550px;margin-bottom:2rem;border-left:3px solid var(--teal);padding-left:1.2rem;font-style:italic}
+.spec-tags{display:flex;gap:.6rem;flex-wrap:wrap}
+.spec-tag{background:rgba(0,168,150,.15);border:1px solid rgba(0,168,150,.3);color:#7ef0e2;font-size:.78rem;font-weight:600;padding:.35rem .9rem;border-radius:50px}
+
+/* ══ REVIEWS ══ */
+.reviews-bg{background:var(--off-white)}
+.rating-hero{background:linear-gradient(135deg,var(--navy) 0%,var(--teal-dark) 100%);border-radius:22px;padding:2.5rem 3rem;display:flex;align-items:center;gap:4rem;margin-bottom:3rem;flex-wrap:wrap;color:#fff}
+.big-num{font-size:5rem;font-weight:800;line-height:1;color:#fff}
+.stars-row{display:flex;gap:3px;margin:.4rem 0}
+.stars-row svg{width:22px;height:22px;fill:var(--gold)}
+.rating-count{font-size:.88rem;color:rgba(255,255,255,.6);margin-top:.3rem}
+.rating-bars{flex:1;min-width:200px}
+.bar-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.55rem;font-size:.82rem}
+.bar-lbl{width:12px;text-align:right;font-weight:700;color:#fff}
+.bar-track{flex:1;height:8px;background:rgba(255,255,255,.15);border-radius:50px;overflow:hidden}
+.bar-fill{height:100%;background:var(--gold);border-radius:50px;transform:scaleX(0);transform-origin:left;transition:transform 1.2s ease}
+.bar-fill.animate{transform:scaleX(1)}
+.bar-count{font-size:.8rem;color:rgba(255,255,255,.6);width:20px}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem}
+.review-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius);padding:1.75rem;transition:box-shadow .25s,transform .25s}
+.review-card:hover{box-shadow:0 12px 40px rgba(0,168,150,.1);transform:translateY(-4px)}
+.reviewer-row{display:flex;align-items:center;gap:.9rem;margin-bottom:1rem}
+.avatar{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1rem;color:#fff;flex-shrink:0}
+.rev-name{font-size:.95rem;font-weight:700;color:var(--navy)}
+.rev-meta{font-size:.75rem;color:var(--muted);margin-top:.1rem}
+.review-stars{display:flex;gap:2px;margin-bottom:.75rem}
+.review-stars svg{width:15px;height:15px;fill:var(--gold)}
+.review-text{font-size:.88rem;color:var(--text);line-height:1.75}
+.review-response{margin-top:1rem;background:var(--teal-light);border-left:3px solid var(--teal);border-radius:0 8px 8px 0;padding:.75rem 1rem;font-size:.8rem;color:var(--teal-dark)}
+.review-response strong{display:block;font-weight:700;margin-bottom:.3rem}
+.review-date{font-size:.75rem;color:var(--muted);margin-top:.75rem}
+
+/* ══ CONTACT ══ */
+.contact-section{background:var(--navy)}
+.contact-section .section-tag{background:rgba(255,255,255,.08);color:rgba(255,255,255,.75)}
+.contact-section .section-title{color:#fff}
+.contact-section .section-sub{color:rgba(255,255,255,.55)}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.contact-cards{display:flex;flex-direction:column;gap:1rem}
+.contact-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:1.4rem;display:flex;gap:1rem;align-items:flex-start;transition:background .2s,transform .2s}
+.contact-card:hover{background:rgba(255,255,255,.09);transform:translateX(4px)}
+.c-icon{width:48px;height:48px;background:var(--teal);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.c-icon svg{width:22px;height:22px;fill:#fff}
+.c-label{font-size:.72rem;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.3rem;font-weight:700}
+.c-value{color:#fff;font-size:.95rem;font-weight:500;line-height:1.6}
+.c-value a{color:#7ef0e2;text-decoration:none;font-weight:700}
+.c-value a:hover{color:#fff}
+
+/* mini map */
+.map-wrap{border-radius:var(--radius);overflow:hidden;position:relative;border:2px solid rgba(0,168,150,.3)}
+.map-wrap iframe{width:100%;height:340px;display:block;filter:hue-rotate(150deg) saturate(0.8)}
+.map-overlay-btn{position:absolute;bottom:1rem;right:1rem;background:var(--teal);color:#fff;padding:.55rem 1.2rem;border-radius:50px;font-size:.82rem;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:.4rem;box-shadow:0 4px 16px rgba(0,0,0,.4);transition:background .2s,transform .2s;z-index:5}
+.map-overlay-btn:hover{background:var(--teal-dark);transform:translateY(-2px)}
+.map-overlay-btn svg{width:15px;height:15px;fill:#fff}
+.map-label{background:rgba(15,39,68,.9);color:#fff;font-size:.78rem;font-weight:600;padding:.4rem .8rem;border-radius:8px;position:absolute;top:.75rem;left:.75rem;display:flex;align-items:center;gap:.4rem;z-index:5;backdrop-filter:blur(4px)}
+.map-label svg{width:14px;height:14px;fill:var(--teal)}
+
+/* ══ FOOTER ══ */
+footer{background:#07111e;color:rgba(255,255,255,.55);padding:4.5rem 5% 2rem}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1.4fr;gap:3.5rem;margin-bottom:3rem}
+.footer-logo img{height:56px;width:auto;object-fit:contain;filter:brightness(0) invert(1)}
+.footer-tagline{font-size:.85rem;margin:1rem 0 1.25rem;line-height:1.8;max-width:280px}
+.footer-phone{display:inline-flex;align-items:center;gap:.5rem;color:var(--teal);font-weight:700;font-size:1rem;text-decoration:none}
+.footer-section h4{color:#fff;font-size:.82rem;font-weight:700;margin-bottom:1rem;text-transform:uppercase;letter-spacing:.08em;display:flex;align-items:center;gap:.5rem}
+.footer-section h4::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.08)}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.footer-links a{color:rgba(255,255,255,.5);text-decoration:none;font-size:.85rem;transition:color .2s;display:flex;align-items:center;gap:.4rem}
+.footer-links a:hover{color:var(--teal)}
+.footer-links a::before{content:'›';color:var(--teal);font-weight:700;opacity:0;transition:opacity .2s}
+.footer-links a:hover::before{opacity:1}
+.footer-hours li{font-size:.85rem;margin-bottom:.45rem;display:flex;justify-content:space-between}
+.footer-hours .always-open{color:#4ade80;font-weight:700}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:1.5rem;display:flex;justify-content:space-between;font-size:.78rem;flex-wrap:wrap;gap:.5rem}
+.footer-bottom a{color:rgba(255,255,255,.4);text-decoration:none}
+
+
+/* ══ PROFESSIONAL POLISH ══ */
+body{font-size:16px;-webkit-font-smoothing:antialiased}
+section{padding:6rem 5%}
+.section-title{letter-spacing:-.02em}
+.section-tag{font-size:.7rem;letter-spacing:.14em}
+
+/* ══ NAVBAR SCROLLED STATE ══ */
+nav.scrolled{box-shadow:0 4px 30px rgba(15,39,68,.15)}
+.nav-book{background:var(--teal);color:#fff!important;padding:.5rem 1.25rem;border-radius:50px;transition:background .2s,transform .2s!important;display:inline-flex;align-items:center;gap:.4rem;font-weight:700}
+.nav-book:hover{background:var(--teal-dark)!important;transform:translateY(-1px)!important}
+.nav-book::after{display:none!important}
+.nav-book svg{width:14px;height:14px;fill:#fff;flex-shrink:0}
+
+/* ══ APPOINTMENT BOOKING SECTION ══ */
+.appointment-section{background:linear-gradient(160deg,#f4fdfb 0%,#eaf7f4 40%,#f8fffe 100%);padding:6rem 5%}
+.appt-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:4.5rem;align-items:start}
+.appt-info h2{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3vw,2.6rem);color:var(--navy);line-height:1.25;margin-bottom:1rem;letter-spacing:-.02em}
+.appt-info p{color:var(--muted);font-size:.95rem;line-height:1.85;margin-bottom:2rem}
+.appt-methods{display:flex;flex-direction:column;gap:.85rem;margin-bottom:2rem}
+.appt-method{display:flex;align-items:flex-start;gap:1rem;padding:1.1rem 1.25rem;border-radius:14px;border:1.5px solid var(--border);background:#fff;transition:border-color .2s,box-shadow .2s,transform .2s}
+.appt-method:hover{border-color:var(--teal);box-shadow:0 6px 24px rgba(0,168,150,.1);transform:translateX(4px)}
+.am-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.am-icon.email-icon{background:linear-gradient(135deg,var(--teal),var(--teal-dark))}
+.am-icon.cal-icon{background:linear-gradient(135deg,#4285f4,#34a853)}
+.am-icon svg{width:21px;height:21px;fill:#fff}
+.am-text strong{display:block;font-size:.92rem;font-weight:700;color:var(--navy);margin-bottom:.2rem}
+.am-text span{font-size:.8rem;color:var(--muted);line-height:1.55}
+.appt-notice{background:rgba(0,168,150,.07);border:1px solid rgba(0,168,150,.22);border-radius:12px;padding:1rem 1.2rem;font-size:.82rem;color:var(--teal-dark);line-height:1.75;display:flex;gap:.75rem;align-items:flex-start}
+.appt-notice svg{width:18px;height:18px;fill:var(--teal);flex-shrink:0;margin-top:2px}
+
+/* Form card */
+.appt-form-card{background:#fff;border-radius:22px;padding:2.5rem;box-shadow:0 24px 70px rgba(15,39,68,.09);border:1.5px solid rgba(0,168,150,.15)}
+.appt-form-card h3{font-size:1.15rem;font-weight:800;color:var(--navy);margin-bottom:.3rem;letter-spacing:-.01em}
+.form-sub{font-size:.82rem;color:var(--muted);margin-bottom:1.75rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1rem}
+.fg label{font-size:.72rem;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.07em}
+.fg input,.fg select,.fg textarea{width:100%;padding:.78rem 1rem;border:1.5px solid #d6e8e5;border-radius:10px;font-family:'Inter',sans-serif;font-size:.9rem;color:var(--text);background:#fcfffe;transition:border-color .2s,box-shadow .2s;outline:none;appearance:none}
+.fg select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235a6a7a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center;padding-right:2.5rem}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(0,168,150,.12);background:#fff}
+.fg input::placeholder,.fg textarea::placeholder{color:#9ab0ac}
+.fg textarea{resize:vertical;min-height:88px;line-height:1.6}
+.fg input[type="date"]{color-scheme:light}
+.form-btns{display:flex;gap:.85rem;flex-wrap:wrap;margin-top:1.5rem;padding-top:1.25rem;border-top:1px solid var(--border)}
+.btn-send-email{background:var(--teal);color:#fff;padding:.85rem 1.7rem;border-radius:50px;font-weight:700;font-size:.88rem;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;transition:transform .2s,box-shadow .2s;box-shadow:0 6px 22px rgba(0,168,150,.35);font-family:'Inter',sans-serif}
+.btn-send-email:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,168,150,.5)}
+.btn-gcal{background:linear-gradient(135deg,#4285f4,#34a853);color:#fff;padding:.85rem 1.7rem;border-radius:50px;font-weight:700;font-size:.88rem;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;transition:opacity .2s,transform .2s;box-shadow:0 6px 22px rgba(66,133,244,.3);font-family:'Inter',sans-serif}
+.btn-gcal:hover{opacity:.9;transform:translateY(-2px)}
+.btn-send-email svg,.btn-gcal svg{width:16px;height:16px;fill:#fff}
+.form-footnote{font-size:.74rem;color:var(--muted);margin-top:1rem;line-height:1.7}
+.form-success{display:none;background:rgba(6,214,160,.1);border:1.5px solid rgba(6,214,160,.35);border-radius:12px;padding:1rem 1.25rem;font-size:.88rem;color:#065f46;font-weight:600;align-items:center;gap:.65rem;margin-top:1rem}
+.form-success svg{width:20px;height:20px;fill:#065f46;flex-shrink:0}
+@media(max-width:960px){.appt-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.form-row{grid-template-columns:1fr}}
+
+/* ══ SCROLL ANIMATIONS ══ */
+.fade-up{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+.fade-left{opacity:0;transform:translateX(-30px);transition:opacity .7s ease,transform .7s ease}
+.fade-left.visible{opacity:1;transform:translateX(0)}
+.fade-right{opacity:0;transform:translateX(30px);transition:opacity .7s ease,transform .7s ease}
+.fade-right.visible{opacity:1;transform:translateX(0)}
+.stagger-1{transition-delay:.1s}.stagger-2{transition-delay:.2s}.stagger-3{transition-delay:.3s}.stagger-4{transition-delay:.4s}.stagger-5{transition-delay:.5s}.stagger-6{transition-delay:.6s}
+
+/* ══ DIVIDER ══ */
+.wave-divider{overflow:hidden;line-height:0}
+.wave-divider svg{display:block;width:100%}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:960px){
+.hero-content{grid-template-columns:1fr;text-align:center;gap:2.5rem}
+.hero-sub{margin-inline:auto}
+.hero-actions{justify-content:center}
+.hero-card{max-width:420px;margin-inline:auto}
+.about-grid{grid-template-columns:1fr}
+.about-img-wrap{order:-1}
+.doctor-grid{grid-template-columns:1fr;text-align:center}
+.doctor-photo{max-width:280px;margin-inline:auto}
+.doc-quote{margin-inline:auto}
+.spec-tags{justify-content:center}
+.stats-grid{grid-template-columns:1fr 1fr}
+.contact-layout{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+.nav-links{display:none}
+.hamburger{display:flex}
+.nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;padding:1.5rem 5%;box-shadow:0 10px 30px rgba(0,0,0,.1);gap:1.2rem}
+.topbar{justify-content:center;text-align:center;font-size:.72rem}
+section{padding:3.5rem 5%}
+.rating-hero{flex-direction:column;gap:1.5rem;padding:1.75rem}
+.stats-grid{grid-template-columns:1fr 1fr}
+.footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- MEDICAL PARTICLES CANVAS -->
+<canvas id="medical-particles"></canvas>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="topbar-item"><span class="topbar-pulse"></span> Open 24 Hours &mdash; Always Here For You</div>
+  <div class="topbar-item">
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+    <a href="tel:07034256200">0703 425 6200</a>
+  </div>
+  <div class="topbar-item">
+    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5z"/></svg>
+    25 Wole Madariola St, Surulere, Lagos
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="logo">
+    <img src="Images/B-F_logo.png" alt="Best Friends B-F Specialist Hospital Logo"/>
+    <div class="logo-text">
+      <strong>Best Friends B-F</strong>
+      <span>Specialist Hospital</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#doctor">Our Doctor</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#appointment" class="nav-book"><svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>Book Appointment</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grid-pattern"></div>
+  <!-- Floating medical icons -->
+  <div class="hero-floats">
+    <div class="float-icon" style="top:10%;left:5%;animation-duration:8s;animation-delay:0s"><svg width="40" height="40" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg></div>
+    <div class="float-icon" style="top:20%;right:8%;animation-duration:10s;animation-delay:2s"><svg width="50" height="50" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+    <div class="float-icon" style="bottom:20%;left:8%;animation-duration:12s;animation-delay:4s"><svg width="35" height="35" viewBox="0 0 24 24"><path d="M10.5 14H8v-2h2.5V9.5h3V12H16v2h-2.5v2.5h-3V14zm7.5-9H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V7a2 2 0 00-2-2z"/></svg></div>
+    <div class="float-icon" style="bottom:30%;right:5%;animation-duration:9s;animation-delay:1s"><svg width="44" height="44" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg></div>
+    <div class="float-icon" style="top:50%;left:2%;animation-duration:11s;animation-delay:3s"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-text fade-up">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        Open 24 Hours &bull; Surulere, Lagos
+      </div>
+      <h1>Your <em>Best Friend</em><br>in Healthcare</h1>
+      <p class="hero-sub">Compassionate, specialist-led gynecological and family care in the heart of Surulere. Trusted by hundreds of mothers and families across Lagos.</p>
+      <div class="hero-actions">
+        <a href="#appointment" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+          Book Appointment
+        </a>
+        <a href="tel:07034256200" class="btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+    <div class="hero-card fade-up stagger-2">
+      <div class="hero-card-title">Hospital Overview</div>
+      <div class="hero-stat-grid">
+        <div class="hstat"><span class="hstat-num hstat-teal">4.7<span style="font-size:1.4rem">&#9733;</span></span><span class="hstat-lbl">Google Rating</span></div>
+        <div class="hstat"><span class="hstat-num hstat-gold" data-count="26">0</span><span class="hstat-lbl">Patient Reviews</span></div>
+        <div class="hstat"><span class="hstat-num hstat-teal">24/7</span><span class="hstat-lbl">Always Open</span></div>
+        <div class="hstat"><span class="hstat-num hstat-gold">HMO</span><span class="hstat-lbl">Accepted</span></div>
+      </div>
+      <div class="open-now"><span class="pulse-dot"></span> We are OPEN right now &mdash; walk in anytime</div>
+      <div class="medical-cross-anim">
+        <div class="mcross"><svg viewBox="0 0 24 24"><path d="M10.5 14H8v-2h2.5V9.5h3V12H16v2h-2.5v2.5h-3V14z"/></svg></div>
+        <div class="mcross"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+        <div class="mcross"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ECG Line -->
+  <div class="ecg-container">
+    <svg class="ecg-svg" width="200%" height="70" viewBox="0 0 1440 70" preserveAspectRatio="none">
+      <polyline points="0,35 100,35 120,35 130,10 140,60 150,10 160,55 170,35 300,35 320,35 330,15 340,55 350,15 360,50 370,35 500,35 520,35 530,12 540,58 550,12 560,52 570,35 700,35 720,35 730,10 740,60 750,10 760,55 770,35 900,35 920,35 930,15 940,55 950,15 960,50 970,35 1100,35 1120,35 1130,12 1140,58 1150,12 1160,52 1170,35 1300,35 1320,35 1330,10 1340,60 1350,10 1360,55 1370,35 1440,35" fill="none" stroke="rgba(0,168,150,0.6)" stroke-width="2"/>
+    </svg>
+  </div>
+</section>
+
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-item fade-up stagger-1">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+      Trusted Private Hospital
+    </div>
+    <div class="trust-item fade-up stagger-2">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg></div>
+      Expert Specialist Doctors
+    </div>
+    <div class="trust-item fade-up stagger-3">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+      Gynecology &amp; Obstetrics
+    </div>
+    <div class="trust-item fade-up stagger-4">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg></div>
+      HMO Accepted
+    </div>
+    <div class="trust-item fade-up stagger-5">
+      <div class="trust-icon"><svg viewBox="0 0 24 24"><path d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24z"/></svg></div>
+      4.7 &#9733; Google Rated
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about-bg">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap fade-left">
+        <div class="about-deco"></div>
+        <img src="Images/front-building.jfif" alt="Best Friends B-F Specialist Hospital front building" class="about-img"/>
+        <div class="about-badge">
+          <strong>4.7&#9733;</strong>
+          <span>26 Reviews</span>
+        </div>
+      </div>
+      <div class="about-copy fade-right">
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+          About Us
+        </span>
+        <h2 class="section-title">One of the Best Hospitals in Surulere, Lagos</h2>
+        <p style="color:var(--muted);font-size:.95rem;line-height:1.85;margin-bottom:.75rem;">Best Friends B-F Specialist Hospital is a premier private healthcare facility in the heart of Surulere. We specialize in gynecological, obstetric and family care &mdash; making us your trusted partner at every stage of life.</p>
+        <p style="color:var(--muted);font-size:.95rem;line-height:1.85;">Our warm, welcoming nurses and specialist doctors are committed to delivering compassionate, world-class care. We accept major HMO plans and remain open 24 hours, every day of the year.</p>
+        <ul class="about-list">
+          <li><span class="chk"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Private, specialist-level gynecological and obstetric care</li>
+          <li><span class="chk"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Comprehensive family care for all ages</li>
+          <li><span class="chk"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Welcoming nurses and specialist doctors on duty 24/7</li>
+          <li><span class="chk"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>HMO-registered &mdash; accepting major health insurance plans</li>
+          <li><span class="chk"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Conveniently located at 25 Wole Madariola St, Surulere</li>
+        </ul>
+        <a href="#contact" class="btn-primary" style="display:inline-flex;align-items:center;gap:.5rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5z"/></svg>
+          Get Directions &amp; Contact
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-section">
+  <div class="stats-grid">
+    <div class="stat-card fade-up stagger-1">
+      <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24z"/></svg></div>
+      <span class="stat-num" data-count="47" data-decimal="true">4.7</span>
+      <span class="stat-lbl">Google Rating</span>
+    </div>
+    <div class="stat-card fade-up stagger-2">
+      <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+      <span class="stat-num" data-count="26">26</span>
+      <span class="stat-lbl">Happy Patients Reviewed</span>
+    </div>
+    <div class="stat-card fade-up stagger-3">
+      <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 18a8 8 0 110-16 8 8 0 010 16zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg></div>
+      <span class="stat-num">24/7</span>
+      <span class="stat-lbl">Hours of Service</span>
+    </div>
+    <div class="stat-card fade-up stagger-4">
+      <div class="stat-icon"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+      <span class="stat-num" data-count="100">100<span class="stat-suffix">%</span></span>
+      <span class="stat-lbl">Dedicated to Your Care</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <span class="section-tag">
+      <svg viewBox="0 0 24 24"><path d="M10.5 14H8v-2h2.5V9.5h3V12H16v2h-2.5v2.5h-3V14z"/></svg>
+      What We Offer
+    </span>
+    <h2 class="section-title fade-up">Our Specialist Services</h2>
+    <p class="section-sub fade-up stagger-1">From prenatal care to emergency services, our experienced medical team provides comprehensive, end-to-end healthcare.</p>
+    <div class="services-grid">
+      <div class="service-card fade-up stagger-1">
+        <div class="svc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+        <h3>Gynecological Care</h3>
+        <p>Comprehensive women's health services including routine check-ups, diagnosis and treatment of all gynecological conditions.</p>
+      </div>
+      <div class="service-card fade-up stagger-2">
+        <div class="svc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M9 12c0 1.66 1.34 3 3 3s3-1.34 3-3V6H9v6zm6-9H9C7.34 3 6 4.34 6 6v6c0 3.31 2.69 6 6 6s6-2.69 6-6V6c0-1.66-1.34-3-3-3zM5 15v2h14v-2H5zm0 4v2h14v-2H5z"/></svg></div>
+        <h3>Obstetrics &amp; Antenatal</h3>
+        <p>Expert pregnancy management, antenatal care and safe delivery services ensuring the wellbeing of mother and child throughout.</p>
+      </div>
+      <div class="service-card fade-up stagger-3">
+        <div class="svc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg></div>
+        <h3>Family Care</h3>
+        <p>Holistic healthcare for the entire family &mdash; from infants to adults &mdash; managed with warmth and medical expertise.</p>
+      </div>
+      <div class="service-card fade-up stagger-4">
+        <div class="svc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg></div>
+        <h3>Private Specialist Consultations</h3>
+        <p>One-on-one consultations with our lead specialist in a private, welcoming and comfortable environment.</p>
+      </div>
+      <div class="service-card fade-up stagger-5">
+        <div class="svc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M20 6h-2.18c.07-.44.18-.86.18-1.3C18 2.12 15.88 0 13.3 0c-1.3 0-2.49.52-3.35 1.36L9 2.28 8.05 1.36C7.19.52 6 0 4.7 0 2.12 0 0 2.12 0 4.7c0 .44.11.86.18 1.3H0v14h20V6zm-9 7h-2v2H7v-2H5v-2h2V9h2v2h2v2z"/></svg></div>
+        <h3>Emergency Services</h3>
+        <p>Round-the-clock emergency care ensuring you receive immediate medical attention whenever you need it, day or night.</p>
+      </div>
+      <div class="service-card fade-up stagger-6">
+        <div class="svc-icon-wrap"><svg viewBox="0 0 24 24"><path d="M11 7H9v2H7v2h2v2h2v-2h2v-2h-2zm1-5C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg></div>
+        <h3>HMO &amp; Health Insurance</h3>
+        <p>We are registered with major HMO providers, making quality specialist healthcare accessible and affordable for all.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTOR -->
+<section id="doctor" class="doctor-section">
+  <svg class="doctor-dna" width="200" height="600" viewBox="0 0 200 600" fill="none">
+    <g stroke="rgba(0,168,150,1)" stroke-width="1.5" opacity="0.6">
+      <path d="M100 0 Q150 30 100 60 Q50 90 100 120 Q150 150 100 180 Q50 210 100 240 Q150 270 100 300 Q50 330 100 360 Q150 390 100 420 Q50 450 100 480 Q150 510 100 540 Q50 570 100 600"/>
+      <path d="M100 0 Q50 30 100 60 Q150 90 100 120 Q50 150 100 180 Q150 210 100 240 Q50 270 100 300 Q150 330 100 360 Q50 390 100 420 Q150 450 100 480 Q50 510 100 540 Q150 570 100 600"/>
+      <line x1="75" y1="30" x2="125" y2="30"/><line x1="75" y1="90" x2="125" y2="90"/>
+      <line x1="75" y1="150" x2="125" y2="150"/><line x1="75" y1="210" x2="125" y2="210"/>
+      <line x1="75" y1="270" x2="125" y2="270"/><line x1="75" y1="330" x2="125" y2="330"/>
+      <line x1="75" y1="390" x2="125" y2="390"/><line x1="75" y1="450" x2="125" y2="450"/>
+      <line x1="75" y1="510" x2="125" y2="510"/><line x1="75" y1="570" x2="125" y2="570"/>
+    </g>
+  </svg>
+  <div class="section-inner">
+    <span class="section-tag" style="background:rgba(0,168,150,.15);color:#7ef0e2;">
+      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+      Meet Our Specialist
+    </span>
+    <div class="doctor-grid">
+      <div class="doctor-photo-wrap fade-left">
+        <div class="doctor-badge">Lead Specialist</div>
+        <div class="doctor-photo">
+          <svg viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+          <span>Doctor Photo</span>
+        </div>
+      </div>
+      <div class="fade-right">
+        <p class="doc-name">Dr. Olarewaju</p>
+        <p class="doc-title">Lead Specialist &mdash; Women&rsquo;s Health &amp; Gynecology</p>
+        <p class="doc-quote">&ldquo;Dr. Olarewaju is truly exceptional. His vast knowledge and expertise in women&rsquo;s health is truly remarkable. His warm and caring demeanor puts patients at ease throughout pregnancy and beyond &mdash; providing guidance, reassurance and world-class medical expertise every step of the way.&rdquo;</p>
+        <div class="spec-tags">
+          <span class="spec-tag">Women&rsquo;s Health</span>
+          <span class="spec-tag">Gynecology</span>
+          <span class="spec-tag">Obstetrics</span>
+          <span class="spec-tag">Antenatal Care</span>
+          <span class="spec-tag">Family Medicine</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews-bg">
+  <div class="section-inner">
+    <span class="section-tag">
+      <svg viewBox="0 0 24 24"><path d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24z"/></svg>
+      Patient Testimonials
+    </span>
+    <h2 class="section-title fade-up">What Our Patients Say</h2>
+    <p class="section-sub fade-up stagger-1">Genuine experiences from mothers and families who trusted us with their care.</p>
+    <div class="rating-hero fade-up stagger-2">
+      <div>
+        <div class="big-num">4.7</div>
+        <div class="stars-row">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z"/></svg>
+        </div>
+        <div class="rating-count">Based on 26 Google Reviews</div>
+      </div>
+      <div class="rating-bars">
+        <div class="bar-row"><span class="bar-lbl">5</span><div class="bar-track"><div class="bar-fill" data-width="76"></div></div><span class="bar-count">20</span></div>
+        <div class="bar-row"><span class="bar-lbl">4</span><div class="bar-track"><div class="bar-fill" data-width="15"></div></div><span class="bar-count">4</span></div>
+        <div class="bar-row"><span class="bar-lbl">3</span><div class="bar-track"><div class="bar-fill" data-width="4"></div></div><span class="bar-count">1</span></div>
+        <div class="bar-row"><span class="bar-lbl">2</span><div class="bar-track"><div class="bar-fill" data-width="0"></div></div><span class="bar-count">0</span></div>
+        <div class="bar-row"><span class="bar-lbl">1</span><div class="bar-track"><div class="bar-fill" data-width="4"></div></div><span class="bar-count">1</span></div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card fade-up stagger-1">
+        <div class="reviewer-row">
+          <div class="avatar" style="background:#00a896;">OO</div>
+          <div><div class="rev-name">Omotoso Olajumoke</div><div class="rev-meta">Local Guide &middot; 17 reviews &middot; 203 photos</div></div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">This is one of the best hospitals in Surulere Lagos, especially for gynecological and family care. Do you want a private hospital? It's definitely here.</p>
+        <div class="review-response"><strong>Response from the owner</strong>Thanks &#128591;</div>
+        <p class="review-date">A year ago</p>
+      </div>
+      <div class="review-card fade-up stagger-2">
+        <div class="reviewer-row">
+          <div class="avatar" style="background:#c8932a;">OK</div>
+          <div><div class="rev-name">Onadein Kehinde</div><div class="rev-meta">1 review</div></div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Dr. Olarewaju is truly exceptional. His vast knowledge and expertise in women's health is truly remarkable. His warm and caring demeanor put me at ease throughout my pregnancy and beyond.</p>
+        <div class="review-response"><strong>Response from the owner</strong>Thank you for your kind words. This spurs us as a hospital to even do more. Best Friends B-F Specialist Hospital is your best friend to walk you through your medicare!</div>
+        <p class="review-date">A year ago</p>
+      </div>
+      <div class="review-card fade-up stagger-3">
+        <div class="reviewer-row">
+          <div class="avatar" style="background:#7c3aed;">AA</div>
+          <div><div class="rev-name">Augustina Aloh</div><div class="rev-meta">1 review</div></div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">I had the most wonderful experience from my day 1 visit at Best Friends. The nurses are welcoming and Dr. Olarewaju is exceptional. Looking at my bundle of joy today I knew I made the right choice picking BF as my HMO.</p>
+        <div class="review-response"><strong>Response from the owner</strong>Thank you for your kind words. This will make us even do more!</div>
+        <p class="review-date">A year ago</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:2.5rem;">
+      <a href="https://www.google.com/maps/search/Best+Friends+B-F+Specialist+Hospital+Surulere+Lagos" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display:inline-flex;margin:0 auto;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24z"/></svg>
+        View All Reviews on Google
+      </a>
+    </p>
+  </div>
+</section>
+
+
+<!-- APPOINTMENT BOOKING -->
+<section id="appointment" class="appointment-section">
+  <div class="section-inner">
+    <div class="appt-grid">
+      <!-- Left: info -->
+      <div class="fade-left">
+        <span class="section-tag">
+          <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+          Book an Appointment
+        </span>
+        <h2>Schedule Your Visit in Minutes</h2>
+        <p>Fill in the form once and choose how you prefer to confirm &mdash; send us a direct email request or add the session to your Google Calendar as a personal reminder. We will call you to confirm.</p>
+        <div class="appt-methods">
+          <div class="appt-method">
+            <div class="am-icon email-icon">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div class="am-text">
+              <strong>Send Email Request</strong>
+              <span>Opens your email app with your details pre-filled &mdash; sent directly to the hospital inbox.</span>
+            </div>
+          </div>
+          <div class="appt-method">
+            <div class="am-icon cal-icon">
+              <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+            </div>
+            <div class="am-text">
+              <strong>Add to Google Calendar</strong>
+              <span>Creates a reminder event on your Google Calendar for your chosen date and time.</span>
+            </div>
+          </div>
+        </div>
+        <div class="appt-notice">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span>We are open <strong>24 hours, 7 days a week</strong> including public holidays. For urgent or emergency care, call us directly at <strong>0703 425 6200</strong> &mdash; no appointment needed.</span>
+        </div>
+      </div>
+
+      <!-- Right: form card -->
+      <div class="appt-form-card fade-right">
+        <h3>Appointment Request Form</h3>
+        <p class="form-sub">All starred fields are required. We will confirm your appointment by phone.</p>
+        <form id="apptForm" novalidate>
+          <div class="form-row">
+            <div class="fg">
+              <label for="apptName">Full Name *</label>
+              <input type="text" id="apptName" placeholder="e.g. Amara Johnson" autocomplete="name"/>
+            </div>
+            <div class="fg">
+              <label for="apptPhone">Phone Number *</label>
+              <input type="tel" id="apptPhone" placeholder="e.g. 0803 000 0000" autocomplete="tel"/>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="apptEmail">Email Address</label>
+            <input type="email" id="apptEmail" placeholder="your@email.com" autocomplete="email"/>
+          </div>
+          <div class="fg">
+            <label for="apptService">Service Required *</label>
+            <select id="apptService">
+              <option value="">Select a service...</option>
+              <option value="Gynecological Consultation">Gynecological Consultation</option>
+              <option value="Obstetrics &amp; Antenatal Care">Obstetrics &amp; Antenatal Care</option>
+              <option value="Family Care / General Consultation">Family Care / General Consultation</option>
+              <option value="Emergency Care">Emergency Care</option>
+              <option value="HMO Consultation">HMO Consultation</option>
+              <option value="Other / Not Sure Yet">Other / Not Sure Yet</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="fg">
+              <label for="apptDate">Preferred Date *</label>
+              <input type="date" id="apptDate"/>
+            </div>
+            <div class="fg">
+              <label for="apptTime">Preferred Time *</label>
+              <select id="apptTime">
+                <option value="">Select time...</option>
+                <option value="08:00">8:00 AM</option>
+                <option value="09:00">9:00 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM (Noon)</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="14:00">2:00 PM</option>
+                <option value="15:00">3:00 PM</option>
+                <option value="16:00">4:00 PM</option>
+                <option value="17:00">5:00 PM</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="19:00">7:00 PM</option>
+                <option value="20:00">8:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg">
+            <label for="apptNote">Additional Notes</label>
+            <textarea id="apptNote" placeholder="Any symptoms, health details, HMO provider, or special requests..."></textarea>
+          </div>
+          <div class="form-btns">
+            <button type="button" class="btn-send-email" onclick="bookByEmail()">
+              <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              Send Email Request
+            </button>
+            <button type="button" class="btn-gcal" onclick="bookCalendar()">
+              <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+              Add to Google Calendar
+            </button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
+            Your email request is ready! Check your email app and hit send.
+          </div>
+          <p class="form-footnote">&#9993;&nbsp; Email opens your default mail application with all details pre-filled.&nbsp; &#128197;&nbsp; Google Calendar creates a reminder &mdash; the hospital team will phone you to confirm. Your information is only used to process your appointment.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT & MAP -->
+<section id="contact" class="contact-section">
+  <div class="section-inner">
+    <span class="section-tag">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5z"/></svg>
+      Find Us
+    </span>
+    <h2 class="section-title fade-up">Contact &amp; Location</h2>
+    <p class="section-sub fade-up stagger-1">We are open 24 hours every single day. Walk in or call us &mdash; we are always ready to help you.</p>
+    <div class="contact-layout">
+      <div class="contact-cards fade-left">
+        <div class="contact-card">
+          <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5z"/></svg></div>
+          <div>
+            <div class="c-label">Address</div>
+            <div class="c-value">25 Wole Madariola Street<br>Surulere, Lagos 101283, Nigeria</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg></div>
+          <div>
+            <div class="c-label">Phone</div>
+            <div class="c-value"><a href="tel:07034256200">0703 425 6200</a></div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2zm0 18a8 8 0 110-16 8 8 0 010 16zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg></div>
+          <div>
+            <div class="c-label">Opening Hours</div>
+            <div class="c-value" style="color:#4ade80;font-weight:700;">Open 24 Hours &mdash; 7 Days a Week</div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="c-icon"><svg viewBox="0 0 24 24"><path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/></svg></div>
+          <div>
+            <div class="c-label">Google Plus Code</div>
+            <div class="c-value">F8WQ+6F Lagos</div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-right">
+        <div class="map-wrap">
+          <div class="map-label">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5z"/></svg>
+            Best Friends B-F Specialist Hospital
+          </div>
+          <iframe
+            title="Best Friends B-F Specialist Hospital Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.721476799285!2d3.3558099999999997!3d6.498219999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8c4e4e4e4e4f%3A0x0!2s25+Wole+Madariola+St%2C+Surulere%2C+Lagos!5e0!3m2!1sen!2sng!4v1683000000000!5m2!1sen!2sng"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <a href="https://www.google.com/maps/search/25+Wole+Madariola+Street+Surulere+Lagos+Nigeria/@6.4982,3.3558,17z" target="_blank" rel="noopener noreferrer" class="map-overlay-btn">
+            <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="Images/B-F_logo.png" alt="Best Friends B-F Specialist Hospital"/></div>
+        <p class="footer-tagline">Your best friend to walk you through your medicare. Compassionate, expert specialist care in the heart of Surulere, Lagos.</p>
+        <a href="tel:07034256200" class="footer-phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          0703 425 6200
+        </a>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#doctor">Our Doctor</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Gynecological Care</a></li>
+          <li><a href="#services">Obstetrics</a></li>
+          <li><a href="#services">Antenatal Care</a></li>
+          <li><a href="#services">Family Medicine</a></li>
+          <li><a href="#services">Emergency Services</a></li>
+          <li><a href="#services">HMO Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Opening Hours</h4>
+        <ul class="footer-hours" style="list-style:none;">
+          <li><span>Monday &ndash; Sunday</span><span class="always-open">24 Hours</span></li>
+          <li><span>Public Holidays</span><span class="always-open">Open</span></li>
+          <li><span>Emergencies</span><span class="always-open">Always</span></li>
+        </ul>
+        <a href="https://www.google.com/maps/search/25+Wole+Madariola+Street+Surulere+Lagos" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:.4rem;color:var(--teal);font-size:.82rem;font-weight:600;text-decoration:none;margin-top:1rem;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5z"/></svg>
+          Get Directions
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Best Friends B-F Specialist Hospital. All rights reserved.</span>
+      <span>25 Wole Madariola St, Surulere, Lagos &middot; F8WQ+6F &middot; <a href="tel:07034256200">0703 425 6200</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile nav
+document.getElementById('hamburger').addEventListener('click',function(){document.getElementById('navLinks').classList.toggle('open');});
+document.querySelectorAll('#navLinks a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open');});});
+
+// Scroll reveal
+var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.12});
+document.querySelectorAll('.fade-up,.fade-left,.fade-right').forEach(function(el){obs.observe(el);});
+
+// Rating bars animate
+var barObs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.querySelectorAll('.bar-fill').forEach(function(b){var w=b.dataset.width||'0';b.style.width='0%';setTimeout(function(){b.style.transition='width 1.2s ease';b.style.width=w+'%';},200);});}});},{threshold:0.3});
+var rh=document.querySelector('.rating-hero');if(rh)barObs.observe(rh);
+
+// Counter animation
+function runCounter(el){var target=parseInt(el.dataset.count,10);var dec=el.dataset.decimal==='true';var suf=el.querySelector('.stat-suffix')?el.querySelector('.stat-suffix').outerHTML:'';var cur=0;var t=setInterval(function(){cur+=target/90;if(cur>=target){cur=target;clearInterval(t);}el.innerHTML=dec?(cur/10).toFixed(1)+suf:Math.floor(cur)+suf;},16);}
+var cobs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.querySelectorAll('[data-count]').forEach(runCounter);cobs.unobserve(e.target);}});},{threshold:0.4});
+document.querySelectorAll('.stats-grid').forEach(function(el){cobs.observe(el);});
+
+// Floating medical symbols canvas
+(function(){
+  var c=document.getElementById('medical-particles');
+  if(!c)return;
+  var ctx=c.getContext('2d');
+  function rs(){c.width=window.innerWidth;c.height=window.innerHeight;}
+  rs();window.addEventListener('resize',rs);
+  var syms=['+','&#x271A;','&#x2665;'],cols=['rgba(0,168,150,0.15)','rgba(15,39,68,0.12)'],pts=[];
+  for(var i=0;i<35;i++){pts.push({x:Math.random()*window.innerWidth,y:Math.random()*window.innerHeight,sz:Math.random()*20+8,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5,col:cols[Math.floor(Math.random()*cols.length)],sym:['+','x','o'][Math.floor(Math.random()*3)]});}
+  function draw(){ctx.clearRect(0,0,c.width,c.height);pts.forEach(function(p){ctx.save();ctx.globalAlpha=.4;ctx.font='bold '+p.sz+'px Arial';ctx.fillStyle=p.col;ctx.fillText(p.sym,p.x,p.y);ctx.restore();p.x+=p.vx;p.y+=p.vy;if(p.x<-30)p.x=c.width+30;if(p.x>c.width+30)p.x=-30;if(p.y<-30)p.y=c.height+30;if(p.y>c.height+30)p.y=-30;});requestAnimationFrame(draw);}
+  draw();
+})();
+
+// ── Appointment Booking ──
+function getApptData(){
+  return {
+    name:    document.getElementById('apptName').value.trim(),
+    phone:   document.getElementById('apptPhone').value.trim(),
+    email:   document.getElementById('apptEmail').value.trim(),
+    service: document.getElementById('apptService').value,
+    date:    document.getElementById('apptDate').value,
+    time:    document.getElementById('apptTime').value,
+    note:    document.getElementById('apptNote').value.trim()
+  };
+}
+function validateAppt(d){
+  if(!d.name||!d.phone||!d.service||!d.date||!d.time){
+    alert('Please fill in the required fields:\n\u2022 Full Name\n\u2022 Phone Number\n\u2022 Service Required\n\u2022 Preferred Date\n\u2022 Preferred Time');
+    return false;
+  }
+  return true;
+}
+function bookByEmail(){
+  var d=getApptData();
+  if(!validateAppt(d))return;
+  var body=
+    'Appointment Request\n' +
+    '===================\n' +
+    'Name:    ' + d.name + '\n' +
+    'Phone:   ' + d.phone + '\n' +
+    (d.email ? 'Email:   ' + d.email + '\n' : '') +
+    'Service: ' + d.service + '\n' +
+    'Date:    ' + d.date + '\n' +
+    'Time:    ' + d.time + '\n' +
+    (d.note ? '\nNotes:\n' + d.note + '\n' : '') +
+    '\n---\nSubmitted via Best Friends B-F Specialist Hospital website.';
+  var subject='Appointment Request – ' + d.name + ' – ' + d.date;
+  var link = document.createElement('a');
+  link.href = 'mailto:bestfriendsbfhospital@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  link.click();
+  var s=document.getElementById('formSuccess');
+  if(s){s.style.display='flex';}
+}
+function bookCalendar(){
+  var d=getApptData();
+  if(!validateAppt(d))return;
+  var dp=d.date.replace(/-/g,'');
+  var tp=d.time.replace(':','');
+  var startDt=dp+'T'+tp+'00';
+  var endHour=(parseInt(d.time.split(':')[0],10)+1).toString().padStart(2,'0');
+  var endDt=dp+'T'+endHour+d.time.split(':')[1]+'00';
+  var details='Patient: '+d.name+'%0APhone: '+encodeURIComponent(d.phone)+'%0AService: '+encodeURIComponent(d.service)+(d.note?'%0ANotes: '+encodeURIComponent(d.note):'');
+  var url='https://calendar.google.com/calendar/render?action=TEMPLATE' +
+    '&text='+encodeURIComponent('Appointment – Best Friends B-F Specialist Hospital') +
+    '&dates='+startDt+'/'+endDt +
+    '&details='+details +
+    '&location='+encodeURIComponent('25 Wole Madariola St, Surulere, Lagos, Nigeria') +
+    '&sf=true&output=xml';
+  window.open(url,'_blank','noopener,noreferrer');
+}
+
+
+// Navbar scroll effect
+window.addEventListener('scroll',function(){
+  var nav=document.getElementById('navbar');
+  if(nav)nav.classList.toggle('scrolled',window.scrollY>60);
+});
+
+</script>
+</body>
+</html>
